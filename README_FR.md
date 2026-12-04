@@ -16,6 +16,8 @@ Ce dépôt contient le **style corporatif officiel**, les **templates**, et les
 **structures de référence** utilisées dans tous les projets InterIA : cadres de preuve,
 labs mathématiques, articles LaTeX, jeux de données, visualisations.
 
+[Voir les démos en ligne](https://couret-interia.github.io/interia-style/) pour explorer la mise en page et les composants.
+
 Il centralise :
 
 - une identité visuelle commune (badges, entêtes),
