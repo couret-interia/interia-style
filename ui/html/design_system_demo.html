@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>InterIA Design System v2.5 — Demo</title>
   <!-- Adjust the path below if ui/ is not at the same level -->
   <link rel="stylesheet" href="../css/interia.components.css">
 </head>
 <body>
+  <a class="ia-skip-link" href="#main">Skip to content</a>
   <div class="ia-page">
 
     <!-- Header -->
@@ -15,14 +17,14 @@
         <div class="ia-header-logo">InterIA</div>
         <div class="ia-header-tagline">Mathematics × AI × Open Science</div>
       </div>
-      <nav class="ia-nav">
-        <a class="ia-btn ia-btn-ghost" href="#">Docs</a>
-        <a class="ia-btn ia-btn-primary" href="#">GitHub</a>
+      <nav class="ia-nav" aria-label="Primary navigation">
+        <a class="ia-btn ia-btn-ghost" href="https://github.com/couret-interia/interia-style/blob/main/STYLE_GUIDE.md">Docs</a>
+        <a class="ia-btn ia-btn-primary" href="https://github.com/couret-interia/interia-style">GitHub</a>
       </nav>
     </header>
 
     <!-- Page title -->
-    <main>
+    <main id="main" tabindex="-1">
       <h1 class="ia-title">InterIA Design System v2.5</h1>
       <p class="ia-subtitle">
         A reusable UI kit for InterIA repositories: style, layout, cards, gallery,

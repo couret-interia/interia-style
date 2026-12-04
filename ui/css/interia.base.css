@@ -16,6 +16,7 @@ body {
   color: var(--ia-gray-900);
   background-color: var(--ia-white);
   line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 /* Page container */
@@ -85,4 +86,25 @@ pre {
   color: var(--ia-primary-dark);
   border-bottom: 1px solid var(--ia-gray-100);
   padding-bottom: var(--ia-space-xs);
+}
+
+/* Keyboard navigation remains visible over both light and filled controls. */
+:focus-visible {
+  outline: 3px solid var(--ia-primary-dark);
+  outline-offset: 3px;
+}
+
+.ia-skip-link {
+  position: absolute;
+  top: var(--ia-space-sm);
+  left: var(--ia-space-sm);
+  z-index: 1;
+  padding: var(--ia-space-sm) var(--ia-space-md);
+  color: var(--ia-primary-dark);
+  background: var(--ia-white);
+  transform: translateY(-150%);
+}
+
+.ia-skip-link:focus {
+  transform: translateY(0);
 }
