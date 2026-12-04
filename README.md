@@ -14,6 +14,8 @@
 
 This repository contains the **official corporate style**, **templates**, and **reference structures** used across all InterIA projects: research frameworks, math labs, proof articles, datasets, and visualizations.
 
+[Open the live demos](https://couret-interia.github.io/interia-style/) to explore the layout and UI components.
+
 It defines:
 
 - a consistent **visual identity** (badges, headers, layout),
@@ -36,7 +38,7 @@ The InterIA ecosystem aims to unify:
 - professional scientific presentation,
 - shared templates for all teams and contributors.
 
-Having a unified corporate style ensures that all InterIA projects — from proof frameworks (T1′–T4) to exploratory math labs — share the same structure, tone, and level of clarity.
+The historical T1′–T4 archive and exploratory math labs use the same style for their documentation and examples.
 
 ---
 
