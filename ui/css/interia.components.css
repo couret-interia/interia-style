@@ -49,6 +49,12 @@
   transition: background var(--ia-transition-fast), color var(--ia-transition-fast), border var(--ia-transition-fast);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .ia-btn {
+    transition: none;
+  }
+}
+
 .ia-btn-primary {
   background: var(--ia-primary);
   color: white;

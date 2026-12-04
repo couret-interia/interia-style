@@ -108,9 +108,3 @@ pre {
 .ia-skip-link:focus {
   transform: translateY(0);
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .ia-btn {
-    transition: none;
-  }
-}
