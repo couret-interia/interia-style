@@ -8,6 +8,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--ia-space-md);
   padding: var(--ia-space-md) 0;
   margin-bottom: var(--ia-space-lg);
 }
@@ -27,6 +29,7 @@
 
 .ia-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--ia-space-md);
   align-items: center;
 }
@@ -35,6 +38,7 @@
 
 .ia-btn {
   display: inline-flex;
+  min-height: 44px;
   align-items: center;
   justify-content: center;
   padding: 6px 12px;
@@ -81,7 +85,7 @@
 
 .ia-card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: var(--ia-space-lg);
 }
 
@@ -154,7 +158,7 @@
 
 .ia-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: var(--ia-space-md);
 }
 
@@ -184,7 +188,7 @@
 
 .ia-multiagent-cluster {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
   gap: var(--ia-space-md);
 }
 
