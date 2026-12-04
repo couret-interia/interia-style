@@ -3,14 +3,32 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
-  group: github-pages
+  group: github-pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
+  verify-site:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check site entry point and assets
+        run: |
+          test -s ui/index.html
+          test -s ui/css/interia.components.css
+          test -s ui/html/design_system_demo.html
+          test -s ui/html/component_gallery.html
+          test -s ui/html/demo.html
+
   deploy:
+    needs: verify-site
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -21,8 +39,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Check site entry point and assets
-        run: test -s ui/index.html && test -s ui/html/design_system_demo.html && test -s ui/css/interia.components.css
       - name: Configure GitHub Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Upload site
