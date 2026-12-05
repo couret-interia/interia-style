@@ -35,5 +35,6 @@ verify_file() {
 }
 
 verify_file 'pages/index.html' ''
-verify_file 'ui/html/design_system_demo.html' 'ui/html/design_system_demo.html'
-verify_file 'ui/css/interia.components.css' 'ui/css/interia.components.css'
+for source in ui/html/*.html ui/css/*.css; do
+    verify_file "$source" "$source"
+done
