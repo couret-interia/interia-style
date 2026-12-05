@@ -20,6 +20,15 @@ jobs:
           cp -R ui _site/ui
           cp pages/index.html _site/index.html
           python3 tools/check_pages.py _site
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test dependencies
+        run: |
+          python3 -m pip install playwright==1.65.3
+          python3 -m playwright install --with-deps chromium
+      - name: Test narrow layouts, keyboard navigation and reduced motion
+        run: python3 tools/check_browser.py _site
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site
